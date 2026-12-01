@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse Fixiconics service photos and work shared by local fundis.">
+    <title>Gallery | Fixiconics</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="gallery-page">
+    <header>
+        <nav class="navbar site-navbar">
+            <a href="index.html#home" class="logo">
+                <img class="brand-mark" src="favicon.svg?v=2" alt="">
+                <span class="brand-wordmark">Fix <span>Iconics</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+                <li><a href="index.html#how-it-works">How it Works</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a class="header-login" href="login.html">Log in</a>
+                <a class="header-cta" href="register.html">Get started</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="project-gallery-intro">
+            <p class="project-gallery-eyebrow">FIXICONICS IN ACTION</p>
+            <h1>Community work gallery</h1>
+            <p>Explore service examples and photos of completed work shared by fundis. Videos are not included here.</p>
+        </section>
+        <section class="project-gallery-section" aria-labelledby="stockGalleryHeading">
+            <div class="project-gallery-heading">
+                <h2 id="stockGalleryHeading">Service inspiration</h2>
+                <p>Example photos used to illustrate the services available on Fixiconics.</p>
+            </div>
+            <div id="stockGallery" class="project-gallery-grid"></div>
+        </section>
+        <section class="project-gallery-section fundi-gallery-section" aria-labelledby="fundiGalleryHeading">
+            <div class="project-gallery-heading">
+                <h2 id="fundiGalleryHeading">Work shared by fundis</h2>
+                <p id="fundiGalleryStatus" role="status" aria-live="polite">Loading fundi photos...</p>
+            </div>
+            <div id="fundiGallery" class="project-gallery-grid"></div>
+        </section>
+    </main>
+    <footer>
+        <h2><img class="brand-mark" src="favicon.svg?v=2" alt="">Fixiconics</h2>
+        <p>&copy; 2026 Fixiconics. All rights reserved.</p>
+    </footer>
+    <script src="service-catalog.js"></script>
+    <script src="gallery.js"></script>
+</body>
+</html>

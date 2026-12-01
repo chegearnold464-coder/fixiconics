@@ -1,0 +1,13 @@
+{
+  "name": "fixiconics",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:preview": "node scripts/build-static-preview.js",
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "nodemailer": "^10.6.1"
+  }
+}

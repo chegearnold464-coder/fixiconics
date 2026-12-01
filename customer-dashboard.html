@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Customer Dashboard|Fixiconics</title>
+        <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="dashboard.css">
+    </head>
+    <body class="dashboard-body">
+        <div class="dashboard-layout">
+        <!--Sidebar-->
+        <aside class="dashboard-sidebar">
+            <a href="index.html" class="logo">
+                <img class="brand-mark" src="favicon.svg?v=2" alt="">
+                <span class="brand-wordmark">Fix <span>Iconics</span></span>
+            </a>
+            <p class="sidebar-label">CUSTOMER MENU</p>
+            <nav class="dashboard-nav">
+                <a href="#overview" class="active">Dashboard</a>
+                <a href="#bookings">My Bookings</a>
+                <a href="#services">Find Services</a>
+                <a href="#profile">My Profile</a>
+                <a href="payments.html">Payments</a>
+            </nav>
+            <a href="index.html" class="logout-link" data-logout>
+                Log out
+            </a>
+        </aside>
+        <!--Main dashboard-->
+        <main class="dashboard-main">
+            <header class="dashboard-topbar">
+                <p class="dashboard-date">FIXICONICS CUSTOMER PORTAL</p>
+                <h2>My Dashboard</h2>
+            </header>
+            <section class="welcome-panel" id="overview">
+                <div class="welcome-copy">
+                    <p>WELCOME TO FIXICONICS</p>
+                    <h1 id="customerWelcome">Hello, Customer!</h1>
+                    <p>
+                        Find trusted professionals and manage your service booking in one place.
+                    </p>
+                    <a href="#services" class="dashboard-button">
+                        Find a Service
+                    </a>
+                </div>
+                <aside class="welcome-art" aria-label="A plumber repairing a water pipe">
+                    <img
+                        src="https://images.unsplash.com/photo-1748442001865-5583ec02ae22?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                        alt="A worker inspecting valves and pipes in an industrial setting">
+                    <p>Photo by <a href="https://unsplash.com/photos/D8QERQMlfRs" target="_blank" rel="noopener noreferrer">Hakan Çınar on Unsplash</a></p>
+                </aside>
+            </section>
+            <!--Statistics-->
+            <section class="dashboard-stats">
+                <div class="stat-card">
+                    <p>Total Bookings</p>
+                    <h2 id="customerTotalBookings">0</h2>
+                    <small>Your service requests</small>
+                </div>
+                <div class="stat-card">
+                    <p>Active Bookings</p>
+                    <h2 id="customerActiveBookings">0</h2>
+                    <small>Jobs in Progress</small>
+                </div>
+                <div class="stat-card">
+                    <p>Completed Jobs</p>
+                    <h2 id="customerCompletedBookings">0</h2>
+                    <small>Successfully completed</small>
+                </div>
+            </section>
+            <!--Recent bookings-->
+            <section class="dashboard-section" id="bookings">
+                <div class="section-title">
+                    <h2>Recent bookings</h2>
+                    <a href="#bookings">View All</a>
+                </div>
+                <p id="customerBookingMessage" class="dashboard-feedback" role="status" aria-live="polite"></p>
+                <div id="customerBookingsList" class="booking-list">
+                    <div id="customerBookingsEmpty" class="empty-state">
+                        <span>📋</span>
+                        <h3>No bookings yet</h3>
+                        <p>
+                            Your service requests will appear here when you make your first bookings.
+                        </p>
+                        <a href="#services" class="dashboard-button">
+                            Explore services
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <!--Available services-->
+            <section class="dashboard-section" id="services">
+                <div class="section-title">
+                    <h2>Find a Fundi</h2>
+                </div>
+                <form id="fundiSearchForm" class="dashboard-search-form" role="search">
+                    <label class="sr-only" for="fundiSearchInput">Search by service or skill</label>
+                    <input id="fundiSearchInput" type="search" maxlength="2000" placeholder="Search a service, e.g. plumbing">
+                    <button type="submit">Search fundis</button>
+                </form>
+                <p id="fundiSearchMessage" class="dashboard-feedback" role="status" aria-live="polite">
+                    Search available fundis by their registered skill.
+                </p>
+                <div id="fundiResults" class="dashboard-service-grid"></div>
+            </section>
+            <section class="dashboard-section" id="profile">
+                <div class="section-title">
+                    <h2>My Profile</h2>
+                </div>
+                <div class="customer-profile-card">
+                    <p class="profile-readonly-note">Your account profile is visible to you only and cannot be edited here.</p>
+                    <dl>
+                        <div><dt>Name</dt><dd id="customerProfileName">—</dd></div>
+                        <div><dt>Email</dt><dd id="customerProfileEmail">—</dd></div>
+                        <div><dt>Phone</dt><dd id="customerProfilePhone">—</dd></div>
+                    </dl>
+                </div>
+            </section>
+            <footer class="dashboard-footer">
+                Fixiconics - Connecting Skills to opportunities.
+            </footer>
+        </main>
+        </div>
+        <dialog id="fundiProfileDialog" class="fundi-profile-dialog">
+            <form method="dialog" class="dialog-close-form">
+                <button class="dialog-close" aria-label="Close fundi profile">×</button>
+            </form>
+            <p class="dialog-eyebrow">FUNDI PROFILE</p>
+            <h2 id="selectedFundiName"></h2>
+            <p class="dialog-skill-label">Registered skill</p>
+            <p id="selectedFundiSkill" class="dialog-skill"></p>
+            <p class="dialog-skill-label">Requested service</p>
+            <p id="selectedRequestedService" class="dialog-skill"></p>
+            <section class="selected-fundi-portfolio" aria-labelledby="selectedPortfolioHeading">
+                <h3 id="selectedPortfolioHeading">Work portfolio</h3>
+                <p class="portfolio-privacy-note">Fundi work photos also appear in the public gallery. Their videos are shown here after you select their profile.</p>
+                <p id="fundiPortfolioMessage" class="dashboard-feedback" role="status" aria-live="polite"></p>
+                <div id="fundiPortfolioMedia" class="selected-portfolio-grid"></div>
+            </section>
+            <form id="bookingForm" class="booking-form">
+                <input id="bookingFundiId" type="hidden">
+                <label for="bookingDescription">What do you need done?</label>
+                <textarea id="bookingDescription" name="description" rows="4" maxlength="2000" required
+                    placeholder="Describe the job so the fundi can prepare."></textarea>
+                <label for="bookingDate">Preferred date (optional)</label>
+                <input id="bookingDate" name="requestedDate" type="date">
+                <p id="bookingMessage" class="dashboard-feedback" role="status" aria-live="polite"></p>
+                <button type="submit">Send booking request</button>
+            </form>
+        </dialog>
+        <script src="customer-dashboard.js"></script>
+    </body>
+</html>

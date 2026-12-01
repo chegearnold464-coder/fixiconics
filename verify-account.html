@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Verify account | Fixiconics</title>
+        <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header class="login-header">
+            <nav class="navbar">
+                <a href="index.html" class="login-brand">
+                    <img class="brand-mark" src="favicon.svg?v=2" alt="">
+                    <span class="brand-wordmark">Fix <span>Iconics</span></span>
+                </a>
+                <a href="index.html" class="login-home-link">Back to home</a>
+            </nav>
+        </header>
+        <main class="login-section">
+            <div class="login-container">
+                <div class="login-heading">
+                    <p class="eyebrow">ONE LAST STEP</p>
+                    <h1>Verify your account</h1>
+                    <p>Enter the six-digit verification code sent to your email. Your phone number is kept for account and booking contact details; SMS verification is temporarily disabled.</p>
+                </div>
+                <form id="verificationForm" class="login-form">
+                    <div class="form-group">
+                        <label for="verificationEmail">Email address</label>
+                        <input id="verificationEmail" name="email" type="email" autocomplete="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="emailCode">Email verification code</label>
+                        <input id="emailCode" name="emailCode" type="text" inputmode="numeric"
+                            autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6" required>
+                    </div>
+                    <button type="submit" class="login-submit">Verify email and continue</button>
+                    <p id="verificationMessage" aria-live="polite"></p>
+                    <button id="resendVerification" type="button" class="login-submit">Resend email code</button>
+                </form>
+                <p class="register-prompt">
+                    Already verified? <a href="login.html">Log in</a>
+                </p>
+            </div>
+        </main>
+        <footer>
+            <h2><img class="brand-mark" src="favicon.svg?v=2" alt="">Fixiconics</h2>
+            <p>Connecting skills to opportunities.</p>
+            <p>&copy; 2026 Fixiconics. All rights reserved.</p>
+        </footer>
+        <script src="verify-account.js" defer></script>
+    </body>
+</html>

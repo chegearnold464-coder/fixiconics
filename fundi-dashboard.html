@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Fundi Dashboard | Fixiconics</title>
+        <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="dashboard.css">
+        <script src="service-catalog.js" defer></script>
+        <script src="fundi-profile.js" defer></script>
+        <script src="fundi-dashboard.js" defer></script>
+    </head>
+    <body class="dashboard-body">
+        <div class="dashboard-layout">
+            <!--Fundi sidebar-->
+            <aside class="dashboard-sidebar">
+                <a href="index.html" class="logo">
+                    <img class="brand-mark" src="favicon.svg?v=2" alt="">
+                    <span class="brand-wordmark">Fix <span>Iconics</span></span>
+                </a>
+                <p class="sidebar-label">FUNDI PORTAL</p>
+                <nav class="dashboard-nav">
+                    <a href="#overview" class="active">Dashboard</a>
+                    <a href="#requests"> Job Requests</a>
+                    <a href="#my-jobs">My Jobs</a>
+                    <a href="#earnings">Earnings</a>
+                    <a href="#profile">My Profile</a>
+                </nav>
+                <a href="index.html" class="logout-link" data-logout>
+                    Log out
+                </a>
+            </aside>
+            <!--Main dashboard-->
+            <main class="dashboard-main">
+                <header class="dashboard-topbar">
+                    <div>
+                        <p class="dashboard-date">FIXICONICS PROFESSIONAL PORTAL</p>
+                        <h2>Fundi Dashboard</h2>
+                    </div>
+                    <div class="customer-avatar" aria-hidden="true">
+                        <img id="headerProfilePicture" alt="" hidden>
+                        <span id="headerAvatarInitial">F</span>
+                    </div>
+                </header>
+                <!--Welcome section-->
+                <section class="welcome-panel" id="overview">
+                    <div class="welcome-copy">
+                        <p>WELCOME TO YOUR WORKSPACE</p>
+                        <h1 id="fundiWelcome">Hello, Fundi!</h1>
+                        <div class="fundi-skill-feature">
+                            <span class="fundi-skill-label">YOUR REGISTERED SKILL</span>
+                            <div class="fundi-skill-badge" aria-live="polite">
+                                <span class="fundi-skill-icon" aria-hidden="true">✦</span>
+                                <strong id="fundiProfileSkill">Your main skill will appear here.</strong>
+                            </div>
+                        </div>
+                        <p>
+                            Manage your service requests, connect with customers, and grow your professional business.
+                        </p>
+                        <a href="#requests" class="dashboard-button">
+                            View job requests
+                        </a>
+                    </div>
+                    <aside class="welcome-art" aria-label="A professional at work in a service trade">
+                        <img id="welcomeWorkPhoto"
+                            src="https://images.unsplash.com/photo-1790685632395-de4578a97430?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                            alt="A woman tradesperson in workwear at a metal materials workshop">
+                        <p>Photo by <a id="welcomeWorkPhotoCredit" href="https://unsplash.com/@akili_karoli" target="_blank" rel="noopener noreferrer">Desmond Charles Mushi on Unsplash</a></p>
+                    </aside>
+                </section>
+                <!--Performance statistics-->
+                <section class="dashboard-stats">
+                    <div class="stat-card">
+                        <p>New Requests</p>
+                        <h2 id="fundiPendingCount">0</h2>
+                        <small>Awaiting your response</small>
+                    </div>
+                    <div class="stat-card">
+                        <p>Active Jobs</p>
+                        <h2 id="fundiActiveCount">0</h2>
+                        <small>Jobs in progress</small>
+                    </div>
+                    <div class="stat-card">
+                        <p>Completed Jobs</p>
+                        <h2 id="fundiCompletedCount">0</h2>
+                        <small>Successfully completed</small>
+                    </div>
+                </section>
+                <!--Job requests-->
+                <section class="dashboard-section" id="requests">
+                    <div class="section-title">
+                        <h2>Recent Job Requests</h2>
+                        <a href="#requests">View All</a>
+                    </div>
+                    <p id="fundiRequestMessage" class="dashboard-feedback" role="status" aria-live="polite"></p>
+                    <div id="fundiRequestsList" class="booking-list">
+                        <div class="empty-state">
+                            <span>🔧</span>
+                            <h3>No job requests yet</h3>
+                            <p>
+                                New customer requests will appear here when customers book your services.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+                <!--My jobs-->
+                <section class="dashboard-section" id="my-jobs">
+                    <div class="section-title">
+                        <h2>My Jobs</h2>
+                    </div>
+                    <div id="fundiJobsList" class="booking-list">
+                        <div id="fundiJobsEmpty" class="empty-state">
+                            <span>📋</span>
+                            <h3>No active jobs</h3>
+                            <p>Your accepted and completed jobs will appear here.</p>
+                        </div>
+                    </div>
+                </section>
+                <!--Earnings-->
+                <section class="dashboard-section" id="earnings">
+                    <div class="section-title">
+                        <h2>My Earnings</h2>
+                    </div>
+                    <div class="earnings-title">
+                        <p>Total Earnings</p>
+                        <h2>Ksh 0.00</h2>
+                        <small>
+                            Your completed job earnings will be tracked here.
+                        </small>
+                    </div>
+                </section>
+                <!--Profile-->
+                <section class="dashboard-section" id="profile">
+                    <div class="section-title">
+                        <h2>Professional Profile</h2>
+                    </div>
+                    <div class="profile-panel">
+                        <div class="profile-avatar">
+                            <img id="profilePicture" alt="Fundi profile picture" hidden>
+                            <span id="profileAvatarInitial" aria-hidden="true">F</span>
+                        </div>
+                        <div>
+                            <h3>My Professional Profile</h3>
+                            <div class="profile-picture-controls">
+                                <label for="profilePictureInput">Choose a profile picture</label>
+                                <input id="profilePictureInput" type="file" accept="image/*">
+                                <button id="removeProfilePicture" class="profile-picture-remove" type="button" hidden>
+                                    Remove picture
+                                </button>
+                                <p id="profilePictureMessage" class="profile-picture-message" role="status" aria-live="polite">
+                                    Select an image up to 2 MB. It will be saved separately for your account in this browser.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <section class="portfolio-manager" aria-labelledby="portfolioHeading">
+                        <div class="portfolio-heading">
+                            <h3 id="portfolioHeading">Showcase your work</h3>
+                            <p>Upload photos or record a short video of your work. Photos appear in the public Fixiconics gallery; videos remain available when a customer views your profile.</p>
+                        </div>
+                        <label class="portfolio-upload-label" for="portfolioMediaInput">Choose a work photo or video</label>
+                        <input
+                            id="portfolioMediaInput"
+                            type="file"
+                            accept="image/jpeg,image/png,image/webp,video/mp4,video/webm">
+                        <div class="portfolio-record-controls">
+                            <button id="startPortfolioRecording" type="button">Record work video</button>
+                            <button id="stopPortfolioRecording" type="button" disabled>Stop and upload</button>
+                        </div>
+                        <video id="portfolioRecordingPreview" class="portfolio-recording-preview" controls playsinline hidden></video>
+                        <label class="portfolio-consent">
+                            <input id="portfolioConsent" type="checkbox">
+                            <span>I have permission to share this work and anyone shown. I understand uploaded photos appear in the public gallery.</span>
+                        </label>
+                        <p id="portfolioMessage" class="dashboard-feedback" role="status" aria-live="polite">
+                            Add your work samples to help customers understand your experience.
+                        </p>
+                        <div id="portfolioMediaList" class="portfolio-media-grid"></div>
+                    </section>
+                </section>
+            </main>
+        </div>
+    </body>
+</html>

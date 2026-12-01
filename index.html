@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width,initial-scale=1.0">
+   <title>Fixiconics | Connecting Skills to Opportunities</title>
+   <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+   <!--Website Styling-->
+   <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-page">
+    <!--Navigation bar-->
+    <header>
+        <nav class="navbar site-navbar">
+            <a href="#home" class="logo">
+                <img class="brand-mark" src="favicon.svg?v=2" alt="">
+                <span class="brand-wordmark">Fix <span>Iconics</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services"> Our Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="#how-it-works">How it Works</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a class="header-login" href="login.html">Log in</a>
+                <a class="header-cta" href="register.html">Get started</a>
+            </div>
+        </nav>
+    </header>
+    <!--Main homepage section-->
+    <main>
+        <section class="hero" id="home">
+            <video
+                class="hero-video"
+                aria-hidden="true"
+                muted
+                playsinline
+                preload="none"
+                poster="https://images.pexels.com/videos/18101989/pexels-photo-18101989.jpeg?cs=tinysrgb&amp;dpr=1&amp;w=500">
+                <source
+                    src="https://videos.pexels.com/video-files/18101989/18101989-hd_1280_720_30fps.mp4"
+                    type="video/mp4">
+            </video>
+            <div class="hero-content">
+                <p class="eyebrow">
+                    YOUR SKILL. YOUR OPPORTUNITY. OUR PRIORITY
+                </p>
+                <h1 class="hero-title">
+                    <span class="hero-wordmark">
+                        <img class="brand-mark hero-brand-mark" src="favicon.svg?v=2" alt="">
+                        <span class="hero-wordmark-text">
+                            <span class="hero-wordmark-fundi">Fix</span><span class="hero-wordmark-hub">&nbsp;Iconics</span>
+                        </span>
+                    </span>
+                    <span class="hero-title-copy">
+                        Find the Right <span class="hero-highlight">Fundi</span> For Every Job
+                    </span>
+                </h1>
+                <p class="hero-description">
+                    Connect with skilled and trusted professionals
+                    for your home, business and technical needs today, sign up and get the best you will ever have.
+                </p>
+                <!--Service search-->
+                <form id="homeSearchForm" class="service-box" role="search" action="search-results.html" method="get">
+                    <input
+                      type="search"
+                      id="serviceSearch"
+                      name="q"
+                      maxlength="2000"
+                      placeholder="What service do you need?"
+                      aria-label="What service do you need?"
+                      required>
+                    <button id="searchBtn" type="submit">
+                        Search
+                    </button>  
+                </form>
+                <p class="location-note">
+                    Starting in Kirinyaga County, expanding across Kenya.
+                </p>
+            </div>
+            <a
+                class="hero-video-credit"
+                href="https://www.pexels.com/video/a-man-is-working-on-a-car-under-the-hood-18101989/"
+                target="_blank"
+                rel="noopener noreferrer">Video by utopia 36 on Pexels</a>
+        </section>
+        <!--Service section-->
+        <section class="services" id="services">
+            <div class="section-heading">
+                <p>EXPLORE OUR MARKETPLACE</p>
+                <h2>What services do you need?</h2>
+            </div>
+            <div class="service-grid">
+                <a class="service-card" id="service-plumbing" href="service.html?category=plumbing">
+                    <span aria-hidden="true">🔧</span>
+                    <h3>Plumbing</h3>
+                    <p>Water systems and pipe repairs.</p>
+                    <span class="service-card-link">Explore service</span>
+                </a>
+                <a class="service-card" id="service-electrical" href="service.html?category=electrical">
+                    <span aria-hidden="true">⚡</span>
+                    <h3>Electrical</h3>
+                    <p>Electrical installation and repairs</p>
+                    <span class="service-card-link">Explore service</span>
+                </a>
+                <a class="service-card" id="service-carpentry" href="service.html?category=carpentry">
+                    <span aria-hidden="true">🪚</span>
+                    <h3>Carpentry</h3>
+                    <p>Furniture and woodwork services.</p>
+                    <span class="service-card-link">Explore service</span>
+                </a>
+                <a class="service-card" id="service-painting" href="service.html?category=painting">
+                    <span aria-hidden="true">🎨</span>
+                    <h3>Painting</h3>
+                    <p>Professional painting services.</p>
+                    <span class="service-card-link">Explore service</span>
+                </a>
+                <a class="service-card" id="service-tech-repairs" href="service.html?category=tech-repairs">
+                    <span aria-hidden="true">💻</span>
+                    <h3>Tech Repairs</h3>
+                    <p>Phone and computer repairs.</p>
+                    <span class="service-card-link">Explore service</span>
+                </a>
+                <a class="service-card" id="service-appliance-repairs" href="service.html?category=appliance-repairs">
+                    <span aria-hidden="true">🎟️</span>
+                    <h3>Appliance Repairs</h3>
+                    <p>Household appliance maintenance.</p>
+                    <span class="service-card-link">Explore service</span>
+                </a>
+                <a class="service-card" id="service-construction" href="service.html?category=construction">
+                    <span aria-hidden="true">🏗️</span>
+                    <h3>Construction</h3>
+                    <p>Masonry and building services.</p>
+                    <span class="service-card-link">Explore service</span>
+                </a>
+                <a class="service-card" id="service-automotive" href="service.html?category=automotive">
+                    <span aria-hidden="true">🚗</span>
+                    <h3>Automotive</h3>
+                    <p>Vehicle maintenance and repairs.</p>
+                    <span class="service-card-link">Explore service</span>
+                </a>
+            </div>
+        </section>
+        <section class="home-gallery-section" aria-labelledby="homeGalleryHeading">
+            <div class="home-gallery-heading">
+                <div>
+                    <p class="section-heading-eyebrow">SKILLED HANDS. VISIBLE RESULTS.</p>
+                    <h2 id="homeGalleryHeading">Work from our community</h2>
+                </div>
+                <a href="gallery.html" class="home-gallery-link">Explore the gallery</a>
+            </div>
+            <div class="home-gallery-carousel" aria-label="Project photo slideshow">
+                <img id="homeGalleryImage" alt="" fetchpriority="high">
+                <div class="home-gallery-caption">
+                    <p id="homeGalleryCaption"></p>
+                    <a id="homeGalleryCredit" target="_blank" rel="noopener noreferrer"></a>
+                </div>
+                <button class="home-gallery-control home-gallery-previous" type="button" aria-label="Show previous photo">‹</button>
+                <button class="home-gallery-control home-gallery-next" type="button" aria-label="Show next photo">›</button>
+            </div>
+            <p id="homeGalleryStatus" class="home-gallery-status" role="status" aria-live="polite"></p>
+        </section>
+        <!--How it works-->
+        <section class="how-it-works" id="how-it-works">
+            <div class="section-heading">
+                <p>SIMPLE. CONVENIENT. RELIABLE.</p>
+                <h2>How Fixiconics Works</h2>
+            </div>
+            <div class="steps-grid">
+                <a class="step step-link" href="#serviceSearch" aria-label="Find a service using the search bar">
+                    <h3>Find a Service →</h3>
+                    <p>Explore available professionals.</p>
+                    <span class="step-link-label">Search services</span>
+                </a>
+                <a class="step step-link" href="#serviceSearch" aria-label="Find a fundi using the search bar">
+                    <h3>Find a Fundi →</h3>
+                    <p>Search for professionals by service or skill.</p>
+                    <span class="step-link-label">Search fundis</span>
+                </a>
+                <a class="step step-link" href="register.html" aria-label="Create an account to start making a booking">
+                    <h3>Make a Booking 💯</h3>
+                    <p>Sign up or log in, then send a request to a fundi.</p>
+                    <span class="step-link-label">Get started</span>
+                </a>
+            </div>
+        </section>
+    </main>
+    <!--Footer-->
+    <footer>
+        <h2><img class="brand-mark" src="favicon.svg?v=2" alt="">Fixiconics</h2>
+        <p>&copy;2026 Fixiconics. All rights reserved</p>
+    </footer>
+    <script src="service-catalog.js"></script>
+    <script src="gallery.js"></script>
+    <script src="home.js"></script>
+</body>
+</html>

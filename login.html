@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Log in | Fixiconics</title>
+        <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <!--Login page navigation-->
+        <header class="login-header">
+            <nav class="navbar">
+                <a href="index.html" class="login-brand">
+                    <img class="brand-mark" src="favicon.svg?v=2" alt="">
+                    <span class="brand-wordmark">Fix <span>Iconics</span></span>
+                </a>
+                <a href="index.html" class="login-home-link">Back to home</a>
+            </nav>
+        </header>
+        <!--Login section-->
+        <main class="login-section">
+            <div class="login-container">
+                <div class="login-heading">
+                    <p class="eyebrow">WELCOME BACK</p>
+                    <h1>Log in to Fixiconics</h1>
+                    <p>
+                        Access your account and continue connecting skills to opportunities.
+                    </p>
+                </div>
+                <!--login form-->
+                <form id="loginForm" class="login-form">
+                    <div class="form-group">
+                        <label for="loginEmail">
+                            Email Address
+                        </label>
+                        <input
+                        type="email"
+                        id="loginEmail"
+                        name="email"
+                        autocomplete="email"
+                        placeholder="Enter your email address"
+                        required>
+    
+                    </div>
+                    <div class="form-group">
+                        <label for="loginPassword">Password</label>
+                        <input
+                        type="password"
+                        id="loginPassword"
+                        name="password"
+                        autocomplete="current-password"
+                        placeholder="Enter your password"
+                        required>
+                    </div>
+                    <div class="login-options">
+                        <label class="remember-option">
+                            <input type="checkbox" id="rememberMe">
+                            Remember me
+                        </label>
+                        <a href="#" id="forgotPassword">
+                            Forgot password?
+                        </a>
+                    </div>
+                    <button type="submit" class="login-submit">
+                        Login
+                    </button>
+                    <p id="loginMessage" aria-live="polite"></p>
+    
+                </form>
+                <p class="register-prompt">
+                    Need to verify your email? <a href="verify-account.html">Verify or resend code</a>
+                </p>
+                <div class="login-divider">
+                    <span>NEW TO FUNDI HUB?</span>
+                </div>
+                <p class="register-prompt">
+                    Don't have an account?
+                    <a href="register.html">Create Account</a>
+                </p>
+            </div>
+        </main>
+        <footer>
+            <h2><img class="brand-mark" src="favicon.svg?v=2" alt="">Fixiconics</h2>
+            <p>Connecting skills to opportunities.</p>
+            <p>&copy; 2026 Fixiconics. All rights reserved.</p>
+        </footer>
+        <script src="login.js" defer></script>
+    </body>
+</html>
